@@ -2,7 +2,7 @@
  * @license
  * SPDX-License-Identifier: Apache-2.0
  */
-
+// Updated project
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { DeleteConfirmModal } from './components/DeleteConfirmModal';
 import { StatsStrip } from './components/StatsStrip';
@@ -169,14 +169,14 @@ export default function App() {
         prev.map((task) =>
           task.id === taskId
             ? {
-                ...task,
-                title: values.title,
-                description: values.description,
-                dueDate: values.dueDate,
-                priority: values.priority,
-                completed: values.completed,
-                updatedAt: new Date().toISOString(),
-              }
+              ...task,
+              title: values.title,
+              description: values.description,
+              dueDate: values.dueDate,
+              priority: values.priority,
+              completed: values.completed,
+              updatedAt: new Date().toISOString(),
+            }
             : task
         )
       );
